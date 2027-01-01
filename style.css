@@ -16,6 +16,9 @@
     --hint-yellow: #FCF1CC;
     --pure-white: #FFF;
 }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
     background-color: var(--eye-ball);
@@ -102,8 +105,16 @@ img {
 }
 
 /* Header Styling */
+header{
+    position: relative;
+}
 .navbar {
     min-height: 10vh;
+    position:fixed;
+    top: 0px;
+    z-index: 98;
+    background: var(--eye-ball);
+    width: 100vw;
 }
 
 .logo {
@@ -159,6 +170,7 @@ img {
 
 /* Sections Styling */
 .hero-section {
+    margin-top: 4rem;
     min-height: calc(100vh-10vh);
 }
 
