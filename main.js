@@ -42,9 +42,8 @@ const updateTotals =()=>{
     const price=parseFloat(item.querySelector('.item-total').textContent.replace('$',''));
     totalprice+=price;
     totalQuantity+=quantity;
-    cartValue.textContent=totalQuantity;
   });
-
+  cartValue.textContent=totalQuantity;
   cartTotal.textContent=`$${(totalprice).toFixed(2)}`;
 }
 const showCards = () => {
@@ -116,7 +115,7 @@ const addToCart = (product) => {
       cartItem.remove();
       updateTotals();
       cartProduct=cartProduct.filter(item=> item.id!== product.id);
-      },500)
+      },300)
     }
     else{
     quantityValue.textContent=quantity;
